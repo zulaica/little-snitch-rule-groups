@@ -1,0 +1,13 @@
+{
+  "name": "🕸 ImageOptim",
+  "description": "ImageOptim",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.59KZTZA4XR/net.pornel.ImageOptim",
+      "remote-domains": [
+        "imageoptim.com"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "🕸 AppZapper 3000",
+  "description": "AppZapper 3000",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.H6UVA2SS4K/com.appzapper.appzapper3000",
+      "remote-domains": [
+        "appzapper.com"
+      ]
+    }
+  ]
+}

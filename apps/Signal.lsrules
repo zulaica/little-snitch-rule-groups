@@ -4,15 +4,9 @@
   "rules": [
     {
       "action": "allow",
-      "process": "any",
-      "remote-hosts": [
-        "cdn.signal.org",
-        "cdn2.signal.org",
-        "chat.signal.org",
-        "signal.org",
-        "storage.signal.org",
-        "updates.signal.org",
-        "updates2.signal.org"
+      "process": "identifier.U68MSDN6DR/org.whispersystems.signal-desktop",
+      "remote-domains": [
+        "signal.org"
       ]
     }
   ]

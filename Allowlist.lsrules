@@ -4,9 +4,13 @@
   "rules": [
     {
       "action": "allow",
-      "notes": "Crash reporting with Microsoft Visual Studio App Center.",
+      "notes": "Commonly used telemetry, monitoring, crash reporting, and bug tracking services.",
       "process": "any",
-      "remote-hosts": "in.appcenter.ms"
+      "remote-domains": [
+        "appcenter.ms",
+        "sentry.io",
+        "telemetrydeck.com"
+      ]
     },
     {
       "action": "allow",
@@ -19,7 +23,7 @@
     },
     {
       "action": "allow",
-      "notes": "Commonly used Google hostnames.",
+      "notes": "Commonly used Google hostnames and domains.",
       "process": "any",
       "remote-hosts": [
         "accounts.google.com",
@@ -30,38 +34,29 @@
         "contacts.google.com",
         "docs.google.com",
         "drive.google.com",
-        "firebasestorage.googleapis.com",
-        "firestore.googleapis.com",
-        "fonts.googleapis.com",
         "google.com",
         "images.google.com",
         "mail.google.com",
         "myaccount.google.com",
-        "storage.googleapis.com",
-        "www.google.com",
-        "www.googleapis.com"
-      ]
-    },
-    {
-      "action": "allow",
-      "notes": "Commonly used Google domains.",
-      "process": "any",
+        "www.google.com"
+      ],
       "remote-domains": [
+        "googleapis.com",
         "googleusercontent.com"
       ]
     },
     {
       "action": "allow",
-      "notes": "Commonly used Github hostnames.",
+      "notes": "Commonly used Github hostnames and domains.",
       "process": "any",
       "remote-hosts": [
         "github.com",
         "api.github.com",
         "gist.github.com",
-        "avatars.githubusercontent.com",
-        "camo.githubusercontent.com",
-        "raw.githubusercontent.com",
         "github.githubassets.com"
+      ],
+      "remote-domains": [
+        "githubusercontent.com"
       ]
     }
   ]

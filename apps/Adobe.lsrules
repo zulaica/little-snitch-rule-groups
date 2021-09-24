@@ -1,0 +1,85 @@
+{
+  "name": "🕸 Adobe",
+  "description": "Adobe Creative Cloud",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.ccd.helper",
+      "remote-domains": [
+        "adobe.com",
+        "adobe.io",
+        "adobecces.com",
+        "typekit.com"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.acc.AdobeCreativeCloud",
+      "remote-domains": [
+        "adobe-identity.com",
+        "adobe.com",
+        "adobe.io",
+        "adobecces.com",
+        "adobeccstatic.com",
+        "astockcdn.net",
+        "typekit.net"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.acc.AdobeCreativeCloud",
+      "remote-hosts": [
+        "cdn.substance3d.com",
+        "update.googleapis.com"
+      ]
+    },
+    {
+      "action":"allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.accmac",
+      "remote-domains": [
+        "adobe.io",
+        "adobelogin.com",
+        "adobesc.com",
+        "adobess.com"
+      ]
+    },
+    {
+      "action":"allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.AdobeCRDaemon",
+      "remote-domains": [
+        "adobe.io"
+      ]
+    },
+    {
+      "action":"allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.acc.AdobeDesktopService",
+      "remote-domains": [
+        "adobe.com",
+        "adobe.io",
+        "adobelogin.com",
+        "adobeoobe.com"
+      ]
+    },
+    {
+      "action":"allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.ngl.p7helper",
+      "remote-domains": [
+        "adobe.io"
+      ]
+    },
+    {
+      "action":"allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.gcclient",
+      "remote-domains": [
+        "adobe.io"
+      ]
+    },
+    {
+      "action":"allow",
+      "process": "identifier.JQ525L2MZD/com.adobe.ags",
+      "remote-domains": [
+        "adobe.io"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "🕸 Arturia",
+  "description": "Arturia Software Suite",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.T53ZHSF36C/com.Arturia.ArturiaSoftwareCenterAgent",
+      "remote-domains": [
+        "arturia.net"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.T53ZHSF36C/com.Arturia.ArturiaSoftwareCenter",
+      "remote-domains": [
+        "arturia.net"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.T53ZHSF36C/com.Arturia.updater",
+      "remote-domains": [
+        "arturia.net"
+      ]
+    }
+  ]
+}

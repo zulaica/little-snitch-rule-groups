@@ -1,11 +1,8 @@
 # 🕸 Apps
 
-Individual sets of rules for applications that make network requests and use
-code that's shared across different platforms. These rules are applied to any
-process in order to simplify their use regardless of whether the application is
-making use of a desktop application or is launched from a browser.
+Individual sets of rules for applications that make network requests.
 
-## 1Password 7
+## 1Password
 
 https://1password.com
 
@@ -14,8 +11,6 @@ Rule Group URL:
 ```
 https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/1Password.lsrules
 ```
-
----
 
 ## Discord
 
@@ -27,31 +22,15 @@ Rule Group URL:
 https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/Discord.lsrules
 ```
 
----
+## ImageOptim
 
-## Figma
-
-https://www.figma.com
+https://imageoptim.com
 
 Rule Group URL:
 
 ```
-https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/Figma.lsrules
+https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/ImageOptim.lsrules
 ```
-
----
-
-## Local
-
-https://localwp.com/
-
-Rule Group URL:
-
-```
-https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/Local.lsrules
-```
-
----
 
 ## Notion
 
@@ -63,8 +42,6 @@ Rule Group URL:
 https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/Notion.lsrules
 ```
 
----
-
 ## Signal
 
 https://signal.org
@@ -74,8 +51,6 @@ Rule Group URL:
 ```
 https://raw.githubusercontent.com/zulaica/little-snitch-rule-groups/main/apps/Signal.lsrules
 ```
-
----
 
 ## Visual Studio Code
 

@@ -1,0 +1,15 @@
+{
+  "name": "🕸 AppHouseKitchen",
+  "description": "AlDente",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.3WVC84GB99/com.apphousekitchen.aldente-pro",
+      "remote-domains": [
+        "apphousekitchen.com",
+        "paddleapi.com",
+        "run.app"
+      ]
+    }
+  ]
+}

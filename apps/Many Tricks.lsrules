@@ -1,0 +1,13 @@
+{
+  "name": "🕸 Many Tricks",
+  "description": "Resolutionator",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.METK467GW2/com.manytricks.Resolutionator",
+      "remote-domains": [
+        "manytricks.com"
+      ]
+    }
+  ]
+}

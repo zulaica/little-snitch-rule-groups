@@ -1,0 +1,35 @@
+{
+  "name": "🕸 Objective Development",
+  "description": "Little Snitch, Micro Snitch",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.MLZF7K7B5R/at.obdev.littlesnitch.agent",
+      "remote-domains": [
+        "obdev.at"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.MLZF7K7B5R/at.obdev.littlesnitch.networking",
+      "remote-domains": [
+        "githubusercontent.com",
+        "obdev.at"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.MLZF7K7B5R/at.obdev.littlesnitch.softwareupdate",
+      "remote-domains": [
+        "obdev.at"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.MLZF7K7B5R/at.obdev.MicroSnitch",
+      "remote-domains": [
+        "obdev.at"
+      ]
+    }
+  ]
+}

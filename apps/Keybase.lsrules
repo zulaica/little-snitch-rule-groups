@@ -1,0 +1,37 @@
+{
+  "name": "🕸 Keybase",
+  "description": "Keybase",
+  "rules": [
+    {
+      "action": "allow",
+      "process": "identifier.99229SGT5K/keybase.Electron",
+      "remote-domains": [
+        "keybase.io",
+        "sectigo.com"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.99229SGT5K/keybase",
+      "remote-domains": [
+        "keybase.io",
+        "amazonaws.com"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.99229SGT5K/kbfs",
+      "remote-domains": [
+        "keybaseapi.com"
+      ]
+    },
+    {
+      "action": "allow",
+      "process": "identifier.99229SGT5K/updater",
+      "remote-domains": [
+        "keybaseapi.com",
+        "amazonaws.com"
+      ]
+    }
+  ]
+}
